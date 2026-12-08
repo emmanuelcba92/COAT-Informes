@@ -1,0 +1,22 @@
+name = "coat-informes-gemini"
+main = "index.js"
+compatibility_date = "2026-12-08"
+workers_dev = true
+
+[observability]
+enabled = false
+
+[vars]
+FIREBASE_PROJECT_ID = "informes-coat-a6688"
+ALLOWED_ORIGINS = "https://informescoat.web.app,https://informescoat.firebaseapp.com,https://informescoat.pages.dev"
+CLINICAL_AI_ENABLED = "false"
+
+[[ratelimits]]
+name = "AUTH_LIMIT"
+namespace_id = "136411"
+simple = { limit = 90, period = 60 }
+
+[[ratelimits]]
+name = "EXTRACT_LIMIT"
+namespace_id = "136412"
+simple = { limit = 25, period = 60 }
